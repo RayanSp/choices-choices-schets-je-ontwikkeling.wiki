@@ -20,7 +20,7 @@ Dit is mijn praatplaat, als metafoor heb ik een trein gebruikt die onderweg is n
 ![Foto 02-11-2023 12 58 43](https://github.com/RayanSp/choices-choices-schets-je-ontwikkeling/assets/112861069/72c66ad4-9ef5-42ee-bc15-dcd6617f8179)
 
 
-## Feedback
+## Feedback tijdlijn
 
 Mo en ik hebben naar elkaars tijdlijn gekeken, hierop hebben wij elkaar feedback gegeven. Natuurlijk hebben we er ook bijgezegd wat we goed vonden aan de tijdlijn.  
 

@@ -1,4 +1,4 @@
-Welcome to the choices-choices-schets-je-ontwikkeling wiki!
+# Praatplaat
 
 
 ![Foto 30-10-2023 15 10 40](https://github.com/RayanSp/choices-choices-schets-je-ontwikkeling/assets/112861069/28ee2718-844d-43b0-b626-e73030212431)

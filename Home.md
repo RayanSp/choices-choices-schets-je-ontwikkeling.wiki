@@ -25,10 +25,12 @@ Dit is mijn praatplaat, als metafoor heb ik een trein gebruikt die onderweg is n
 Mo en ik hebben naar elkaars tijdlijn gekeken, hierop hebben wij elkaar feedback gegeven. Natuurlijk hebben we er ook bijgezegd wat we goed vonden aan de tijdlijn.  
 
 Mo zijn feedback naar mij:
-![Foto 03-11-2023 12 29 54](https://github.com/RayanSp/choices-choices-schets-je-ontwikkeling/assets/112861069/f67f221f-8a8c-4e39-93a6-561dd8388b52)
+
+![Foto 03-11-2023 12 27 13](https://github.com/RayanSp/choices-choices-schets-je-ontwikkeling/assets/112861069/e053979b-c978-425b-b3aa-be8ad840d2cb)
 
 
 Mijn feedback naar Mo:
-![Foto 03-11-2023 12 27 13](https://github.com/RayanSp/choices-choices-schets-je-ontwikkeling/assets/112861069/e053979b-c978-425b-b3aa-be8ad840d2cb)
+
+![Foto 03-11-2023 12 29 54](https://github.com/RayanSp/choices-choices-schets-je-ontwikkeling/assets/112861069/f67f221f-8a8c-4e39-93a6-561dd8388b52)
 
 
